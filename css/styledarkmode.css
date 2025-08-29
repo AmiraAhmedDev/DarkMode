@@ -1,0 +1,64 @@
+:root {
+    --whitecolor: #FFF5F2;
+    --seccolor: #0F0E0E;
+    --thirdcolor: #191b18;
+}
+
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    color: var(--whitecolor);
+}
+
+#nav_header header .right_header p {
+    color: var(--thirdcolor);
+}
+
+body {
+    background-color: var(--thirdcolor);
+}
+#setting i{
+    color: var(--whitecolor);
+}
+main #online_eduction {
+    color: var(--whitecolor);
+}
+
+main #our_features {
+    background: var(--thirdcolor);
+
+}
+
+main #our_features .upper_section .left_our_features {
+    background-color: var(--seccolor);
+
+}
+
+main #our_features .features {
+    background-color: var(--seccolor);
+}
+
+main #popular_courses {
+    background-color: var(--thirdcolor);
+}
+
+main #popular_courses .courses {
+    background-color: var(--seccolor);
+}
+main #start_learning .left_learning li{
+    color: var(--whitecolor);
+}
+main #ready_to_start {
+    background: var(--thirdcolor);
+}
+
+main #try_learning {
+    background-color: var(--thirdcolor);
+}
+
+footer {
+    background-color: var(--thirdcolor);
+}
